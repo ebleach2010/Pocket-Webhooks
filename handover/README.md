@@ -77,7 +77,5 @@ The **practice copy** lets you see the app with made-up people and no real data:
 - `README.md`: this file.
 - `STATUS.md`: what is live, what is half built and where, what is queued, and what is waiting on the owner.
 - `RULES.md`: the owner's standing rules. These are not optional.
-- `SECURITY-CHECKLIST.md`: the Firebase, Cloudflare, GitHub, Stripe and Google steps that still need doing, and which ones only the owner can do.
-- `Account-safety-steps.pdf`: the same account steps as a printable sheet written for the owner (dated 2026-11-15).
 - `bundles/`: the unfinished branches as git bundle files (commits on top of `main` only).
 - `briefs/`: the working brief for each unfinished branch, plus `COMMON.md` (rules every builder follows) and the owner's own landing page brief.

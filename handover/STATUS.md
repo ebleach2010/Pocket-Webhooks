@@ -40,7 +40,7 @@ Shipped in the last two days, newest first:
 
 ## 🟡 In progress: three branches, each with a brief
 
-All three were being worked on by background builders at the time of writing. They are **not** on GitHub on purpose (Cloudflare builds every pushed branch at a preview address against the live database; see `SECURITY-CHECKLIST.md`). Each one is in `bundles/wip-<name>.bundle`, holding only the commits on top of `main`. To open one inside a clone of the repo: `git fetch /path/to/bundles/wip-<name>.bundle origin/wip/<name>:wip/<name>`. Do not push it back to GitHub unless the owner has turned off branch builds or Preview URLs in Cloudflare. Read the brief, then `git log main..wip/<name>` and the branch's own entry in `docs/DECISIONS.md` to see how far it got. **None of them has been verified or shipped. Merge `main` into each first.** The bundles are a snapshot from 2026-11-18; the builders kept working after it, so ask the owner for a newer package if one exists.
+All three were being worked on by background builders at the time of writing. They are **not** on GitHub on purpose (Cloudflare builds every pushed branch at a preview address against the live database; the owner has the security checklist). Each one is in `bundles/wip-<name>.bundle`, holding only the commits on top of `main`. To open one inside a clone of the repo: `git fetch /path/to/bundles/wip-<name>.bundle origin/wip/<name>:wip/<name>`. Do not push it back to GitHub unless the owner has turned off branch builds or Preview URLs in Cloudflare. Read the brief, then `git log main..wip/<name>` and the branch's own entry in `docs/DECISIONS.md` to see how far it got. **None of them has been verified or shipped. Merge `main` into each first.** The bundles are a snapshot from 2026-11-18; the builders kept working after it, so ask the owner for a newer package if one exists.
 
 | Branch | Brief | What it is | How far |
 |---|---|---|---|
@@ -78,11 +78,11 @@ In the owner's order:
 
 - **Try the App tour on his iPhone** (fix shipped in 10.99). If it stops, a picture of the message; and his iOS version.
 - **When his old-plan client pays a bill**, whether the one-tap payment on the saved card looked right.
-- **Terms wording** for two advocates working one case as a team (see `SECURITY-CHECKLIST.md`).
+- **Terms wording** for two advocates working one case as a team (the owner has the security checklist).
 - **Agreement wording shown to a client he moves to the current plan**: the new version in `wip/hoursattend` is meant to settle this; he should read the before and after of every sentence that mentions paying ahead.
 - **Whether "New advocate" under the partner's hours should ever go away** (set to disappear at 50 hours). The approved landing page drops the hours display from the hero altogether.
 - **A sharper photo of him** is no longer needed if the approved landing page ships, since it uses the new hero photo.
-- **The account safety steps** in `Account-safety-steps.pdf`: which are done.
+- **The account safety steps** in the owner's account safety sheet: which are done.
 
 ## Not proven
 
